@@ -1,0 +1,53 @@
+{
+  "total": 5000,
+  "levels": {
+    "INFO": 1653,
+    "WARN": 1702,
+    "ERROR": 1645
+  },
+  "status": {
+    "2xx": 1653,
+    "3xx": 0,
+    "4xx": 1702,
+    "5xx": 1645
+  },
+  "topPaths": [
+    {
+      "path": "/api/orders",
+      "count": 577
+    },
+    {
+      "path": "/api/search",
+      "count": 574
+    },
+    {
+      "path": "/api/login",
+      "count": 574
+    },
+    {
+      "path": "/api/logout",
+      "count": 567
+    },
+    {
+      "path": "/api/users/:id",
+      "count": 556
+    },
+    {
+      "path": "/api/health",
+      "count": 550
+    },
+    {
+      "path": "/api/payments",
+      "count": 546
+    },
+    {
+      "path": "/api/users",
+      "count": 536
+    },
+    {
+      "path": "/api/orders/:id",
+      "count": 520
+    }
+  ],
+  "avgResponseTimeMs": 1008.8
+}
